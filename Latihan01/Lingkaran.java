@@ -1,4 +1,4 @@
-package LatihanBidang;
+package Latihan01;
 
 public class Lingkaran extends bidangDuaDimensi{
     private int jariJari;

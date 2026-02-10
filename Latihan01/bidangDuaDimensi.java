@@ -1,4 +1,4 @@
-package LatihanBidang;
+package Latihan01;
 
 public class bidangDuaDimensi {
     protected String nama;

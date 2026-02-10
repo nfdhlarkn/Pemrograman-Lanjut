@@ -1,4 +1,4 @@
-package LatihanBidang;
+package Latihan01;
 
 public class App {
     public static void main(String[] args) {

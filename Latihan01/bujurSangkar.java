@@ -1,4 +1,4 @@
-package LatihanBidang;
+package Latihan01;
 
 public class bujurSangkar extends bidangDuaDimensi{
     private int sisi;
